@@ -346,6 +346,18 @@
     { "source": "/sweekar-bhardwaj.html", "destination": "/writings/the-sarvesh-mishra-show-sweekar-bhardwaj-diabetes-thyroid-pcod", "permanent": true },
     { "source": "/savikar-bhardwaj", "destination": "/writings/the-sarvesh-mishra-show-sweekar-bhardwaj-diabetes-thyroid-pcod", "permanent": true },
     { "source": "/savikar-bhardwaj.html", "destination": "/writings/the-sarvesh-mishra-show-sweekar-bhardwaj-diabetes-thyroid-pcod", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/akashdeep-land-vs-flats", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/akashdeep-land-vs-flats.html", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/akashdeep-land-vs-flats", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/akashdeep-land-vs-flats.html", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/akashdeep", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/akashdeep.html", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/land-vs-flats-real-estate-investment-guide", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/land-vs-flats-real-estate-investment-guide.html", "destination": "/writings/the-sarvesh-mishra-show-akashdeep-land-vs-flats", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/jitendra-adhia-subconscious-mind", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/jitendra-adhia-subconscious-mind.html", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
+    { "source": "/jitendra-adhia-subconscious-mind", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
+    { "source": "/jitendra-adhia-subconscious-mind.html", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
     { "source": "/:path(.*).html", "destination": "/:path", "permanent": true }
   ]
 }
