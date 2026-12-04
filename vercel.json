@@ -358,6 +358,12 @@
     { "source": "/the-sarvesh-mishra-show/jitendra-adhia-subconscious-mind.html", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
     { "source": "/jitendra-adhia-subconscious-mind", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
     { "source": "/jitendra-adhia-subconscious-mind.html", "destination": "/writings/the-sarvesh-mishra-show-jitendra-adhia-subconscious-mind", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/ram-verma-anxiety-ocd", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/ram-verma-anxiety-ocd.html", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
+    { "source": "/ram-verma-anxiety-ocd", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
+    { "source": "/ram-verma-anxiety-ocd.html", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
+    { "source": "/ram-verma", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
+    { "source": "/ram-verma.html", "destination": "/writings/the-sarvesh-mishra-show-ram-verma-anxiety-ocd", "permanent": true },
     { "source": "/:path(.*).html", "destination": "/:path", "permanent": true }
   ]
 }
