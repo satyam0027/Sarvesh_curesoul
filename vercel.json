@@ -374,6 +374,12 @@
     { "source": "/mahaul-kya-hai.html", "destination": "/writings/the-sarvesh-mishra-show-rajiv-ranjan-singh-mahaul-kya-hai", "permanent": true },
     { "source": "/rajiv-ranjan-singh-journalism-ground-reporting-sarvesh-mishra-show", "destination": "/writings/the-sarvesh-mishra-show-rajiv-ranjan-singh-mahaul-kya-hai", "permanent": true },
     { "source": "/rajiv-ranjan-singh-journalism-ground-reporting-sarvesh-mishra-show.html", "destination": "/writings/the-sarvesh-mishra-show-rajiv-ranjan-singh-mahaul-kya-hai", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/rakesh-kumar-chugh-real-estate-business", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/rakesh-kumar-chugh-real-estate-business.html", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/rakesh-kumar-chugh-real-estate-business", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/rakesh-kumar-chugh-real-estate-business.html", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/rakesh-kumar-chugh", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/rakesh-kumar-chugh.html", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
     { "source": "/:path(.*).html", "destination": "/:path", "permanent": true }
   ]
 }
