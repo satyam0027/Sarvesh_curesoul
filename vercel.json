@@ -380,6 +380,12 @@
     { "source": "/rakesh-kumar-chugh-real-estate-business.html", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
     { "source": "/rakesh-kumar-chugh", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
     { "source": "/rakesh-kumar-chugh.html", "destination": "/writings/the-sarvesh-mishra-show-rakesh-kumar-chugh-real-estate-business", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/sanjiv-malik-past-life-regression", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/sanjiv-malik-past-life-regression.html", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
+    { "source": "/sanjiv-malik-past-life-regression", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
+    { "source": "/sanjiv-malik-past-life-regression.html", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
+    { "source": "/sanjiv-malik", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
+    { "source": "/sanjiv-malik.html", "destination": "/writings/the-sarvesh-mishra-show-sanjiv-malik-past-life-regression", "permanent": true },
     { "source": "/:path(.*).html", "destination": "/:path", "permanent": true }
   ]
 }
