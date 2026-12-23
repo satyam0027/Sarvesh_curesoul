@@ -394,6 +394,14 @@
     { "source": "/ayurveda-kidney-health-dr-puneet-dhawan.html", "destination": "/writings/the-sarvesh-mishra-show-puneet-dhawan-ayurveda-kidney-health", "permanent": true },
     { "source": "/puneet-dhawan", "destination": "/writings/the-sarvesh-mishra-show-puneet-dhawan-ayurveda-kidney-health", "permanent": true },
     { "source": "/puneet-dhawan.html", "destination": "/writings/the-sarvesh-mishra-show-puneet-dhawan-ayurveda-kidney-health", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/vivek-satyamitra-restart-life-career", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/the-sarvesh-mishra-show/vivek-satyamitra-restart-life-career.html", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/vivek-satyamitra-restart-life-career", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/vivek-satyamitra-restart-life-career.html", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/how-to-restart-your-life-and-career-at-any-age", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/how-to-restart-your-life-and-career-at-any-age.html", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/vivek-satyamitra", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
+    { "source": "/vivek-satyamitra.html", "destination": "/writings/the-sarvesh-mishra-show-vivek-satyamitra-restart-life-career", "permanent": true },
     { "source": "/:path(.*).html", "destination": "/:path", "permanent": true }
   ]
 }
