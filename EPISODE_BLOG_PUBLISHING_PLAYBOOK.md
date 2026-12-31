@@ -49,7 +49,7 @@ Take:
 - Open Graph tags
 - Twitter tags
 - JSON-LD:
-  - `Article`
+  - `Article` with `isPartOf` pointing at `PodcastSeries` `@id` `https://www.thesarveshmishra.com/#the-sarvesh-mishra-show` (sameAs: YouTube, Spotify `https://open.spotify.com/show/1xErC0MBUOURRbuzDU11Dy`, IMDb `https://www.imdb.com/title/tt54263946/`)
   - `VideoObject`
   - `FAQPage`
   - `BreadcrumbList` (recommended)
